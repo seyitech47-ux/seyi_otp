@@ -1,0 +1,14 @@
+services:
+  - type: worker
+    name: seven1tel-to-telegram-bot
+    env: python
+    region: oregon
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py"
+    envVars:
+      - key: SEVEN1TEL_TOKEN
+        value: your_seven1tel_token_here
+      - key: TELEGRAM_BOT_TOKEN
+        value: your_telegram_bot_token_here
+      - key: TELEGRAM_CHAT_ID
+        value: '@your_telegram_chat_id_here'
